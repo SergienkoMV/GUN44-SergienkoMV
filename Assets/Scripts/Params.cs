@@ -4,5 +4,6 @@ public enum states
     move,
     hit,
     attack,
-    stunned
+    stunned,
+    jump
 }

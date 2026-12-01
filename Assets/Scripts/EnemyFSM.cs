@@ -4,9 +4,6 @@ using UnityEngine;
 
 public class EnemyFSM : StateMachineEnemyFSM
 {
-
-    public EnemyIdleState EnemyIdleState;
-
     void Awake()
     {
         States = new Dictionary<states, TemplateState>();
